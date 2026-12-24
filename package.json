@@ -8,8 +8,8 @@
     "check": "node build.mjs --check"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "1.20.0",
-    "@supabase/supabase-js": "2.120.0",
+    "@anthropic-ai/sdk": "1.23.0",
+    "@supabase/supabase-js": "2.120.1",
     "@tesseract.js-data/deu": "1.0.0",
     "@tesseract.js-data/eng": "1.0.0",
     "@tesseract.js-data/fra": "1.0.0",
